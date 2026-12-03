@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn>=1.5   # TunedThresholdClassifierCV needs 1.5 or later
+ipykernel
