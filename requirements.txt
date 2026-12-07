@@ -3,5 +3,5 @@ pandas
 scipy
 matplotlib
 seaborn
-scikit-learn>=1.5   # TunedThresholdClassifierCV needs 1.5 or later
+scikit-learn>=1.9   # TargetEncoder with a KFold splitter (section 3.3) needs 1.9 or later
 ipykernel
